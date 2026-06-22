@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Form</title>
+</head>
+<body>
+    <h4>Form Details</h4>
+    <hr>
+    <br>
+    <form>
+        <fieldset>
+            <legend>Personal Information:</legend>
+    <label for="un">Username <span style="color: red;">*</span> </label>
+    <input type="text" name="Username" id="un" placeholder="Ur name here" required>
+    <br>
+    <br>
+    <label for="pwd">Password <span style="color: red;">*</span></label>
+    <input type="password" id="pwd" name="Password">
+    <br>
+    <br>
+    <label>Email :</label>
+    <input type="email" name="email">
+    <br>
+    <br>
+    <label>Mobile No.:</label>
+    <input type="tel" title="Enter 10 digit mobile no.." >
+    <br>
+    <br>
+    <label>Age :</label>
+    <input type="number" min="1" max="100" name="age" >
+    <br>
+    <br>
+    <label for=""> Date of joining</label>
+    <input type="date">
+    <br>
+    <br>
+    <label for="">Time of Going</label>
+    <input type="time">
+    <br>
+    <br>
+    <label for="">Enter portfolio link:</label>
+    <input type="url" >
+    </fieldset>
+    <br>
+    <br>
+    <fieldset>
+        <legend>Additional Information</legend>
+    <label> 
+        <input type="checkbox" name="option 1" value="html">HTML
+    </label>
+    <label> 
+        <input type="checkbox" name="option 2" value="css">CSS
+    </label>
+<label> 
+        <input type="checkbox" name="option 3" value="java script">JAVA SCRIPT
+    </label>
+    <br>
+    <br>
+    <label> 
+        <input type="radio" name="gender" value="male">Male
+    </label>
+    <label> 
+        <input type="radio" name="gender" value="female">Female
+    </label>
+    <label> 
+        <input type="radio" name="gender" value="other">Other
+    </label>
+    <br>
+    <br>
+    <label> Rate 1 to 5(HTML)
+        <input type="range" min="1" max="5" name="rating" value="2">
+    </label>
+    <br>
+    <br>
+    <label> Upload resume
+        <input type="file" accept=".pdf,.js">
+    </label>
+    <br>
+    <br>
+    <label for="">Hidden Input</label>
+    <input type="hidden">
+    <br>
+    <br>
+    <label for="color">Choose Color:</label>
+    <select id="color" name="color">
+        <option>Blue</option>
+        <option>Red</option>
+        <option>Green</option>
+        <option>Pink</option>
+    </select>
+    <br>
+    <br>
+
+    <label>Heading Month</label>
+    <input type="month">
+    <input type="search">
+    <input type="week">
+    <input type="image" src="/media/car1.jpg" alt="BMW" height="50px" width="50px">
+    <br>
+    <br>
+    <br>
+    <br>
+    <label for="comments">Enter the Comment:</label>
+    <textarea name="comments" id="comments" rows="4" cols="100"></textarea>
+    </fieldset>
+    <br>
+    <br>
+    <label>Choose Your Fab Color:</label>
+    <input type="color">
+
+    <button type="submit">Submit</button>
+    <button type="reset">Cancel</button>
+    <input type="button" value="reset">
+</form>
+</body>
+</html>

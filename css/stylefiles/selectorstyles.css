@@ -1,0 +1,41 @@
+body {
+    font-style: italic;
+}
+
+/*Universal Selector - (*)  */
+* {
+    background-color: aquamarine;
+}
+
+/* Tag/Element/Type  */
+p {
+    color: blue;
+}
+
+/* Id selector - (#)(it should be unique) */
+#underline {
+    text-decoration: underline;
+    background-color: chocolate;
+}
+
+/* class selector - (.) */
+.ul {
+    text-decoration: underline;
+    text-align: center;
+}
+
+hr {
+    width: 60%;
+    height: 10px;
+    background-color: darkblue;
+}
+
+/* Group - (,) */
+p, h4 {
+    font-size: large;
+    width: 40px;
+}
+
+/* descendant is clarified by a space(" ") */
+/* child selector is clarified by (>) */
+/* Adjacent selector is clarified by (+) */

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regex</title>
+</head>
+<body>
+    <h4>Regex Validation</h4>
+    <hr>
+    <br>
+    <br>
+    <form>
+    <label for="name">Name : </label>
+    <!--[A-Za-z]{2,30} for both capital and small letter-->
+    <!--[A-Z]{2,30} for upper case only--> 
+    <!--[a-z]{2,30} for lower case only--> 
+    <input type="text" id="name" pattern="^[A-Z]{1}[a-z]{2,30} [A-Z]{1}[a-z]{1,10}$" name="username">
+    <br>
+    <br>
+    <label for="phone">Phone No.</label>
+    <input type="text" id="phone" pattern="^\d{3}-\d{3}-\d{4}$">
+    <br>
+    <br>
+    <label for="phone">Phone No.</label>
+    <input type="text" id="phone" pattern="^[6-9]{1}\d{2}-\d{3}-\d{4}">
+    <br>
+    <br>
+    <label for="phone">Phone No.</label>
+    <input type="text" id="phone" pattern="^\+91 [6-9]{1}\d{2}-\d{3}-\d{4}">
+    <br>
+    <br>
+    <label for="pass">Password</label>
+    <input type="text" id="pass" name="pass" pattern=".{8,}">
+    <br>
+    <br>
+    <label for="pass">Password</label>
+    <input type="text" id="pass" name="pass" pattern="^[A-Za-z\d@#$%]{8,}$" title="atleast 8 character"> 
+    <br>
+    <br>
+    <label for="pass">Password</label>
+    <input type="text" id="pass" name="pass" pattern="^(?=.*[A-Z]{1})(?=.*[a-z])(?=.*\d)[A-Za-z]{8,}$">
+    <br>
+    <br>
+    <label for="pass">Password</label>
+    <input type="text" id="pass" name="pass" pattern="^(?=.*[A-Z]){2,}(?=.*[a-z]{2,})(?=.*[0-9]){3,}(?=!@#$%)[A-Za-z\d@$!#?&%]{12,}$">
+    <br>
+    <br>
+    <label for="email">Enter your email</label>
+    <input type="text" id="email" name="email" pattern="^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$">
+
+
+    <br>
+    <br>
+
+    <button type="submit">Submit</button>
+    </form>
+
+</body>
+</html>

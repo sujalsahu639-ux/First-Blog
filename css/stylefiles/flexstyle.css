@@ -1,0 +1,26 @@
+* {
+    padding: 0px;
+    margin: 0px;
+}
+
+.container {
+    height: 500px;
+    width: 700px;
+    border: 5px solid black;
+    display: flex;
+     flex-direction: row;
+    justify-content: center;
+    align-items: center; 
+    flex-wrap: wrap-reverse;
+    /* align-content: space-evenly; */
+    align-content: center;
+    /* align-content: space-around; */
+
+}
+
+.container div {
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    border: 1px solid rgb(25, 25, 143);
+}

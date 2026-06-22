@@ -1,0 +1,24 @@
+.container{
+    height: 400px;
+    display: grid;
+    /* grid-template-columns: auto auto auto; */
+    grid-template-columns: repeat(3, 100px);
+    /* grid-template-rows: 2fr 1fr; */
+    justify-content: space-evenly;
+    align-items: center;
+    
+    /* This is used when you have more then 20 rows 
+    or columns at that time we can use the method of
+    repeat....
+    grid-template-rows: repeat(20, 2fr); */
+
+    background-color: rgb(0, 0, 0);
+    padding: 10px;
+    /* gap: 30px 10px; */
+}
+.container div{
+    background-color: rgb(245, 102, 171);
+    text-align: center;
+    border: 5px solid rgb(218, 12, 149);
+    height: 100px;
+}
