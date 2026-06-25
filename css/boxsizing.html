@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box Sizing</title>
+    <style>
+        .nd {
+            background-color: aqua;
+            width: 100px;
+            height: 50px;
+            border: 10px solid red;
+            padding: 5px;
+            margin: 20px;
+        }
+        .cd {
+            background-color: rgb(27, 93, 11);
+            width: 100px;
+            height: 50px;
+            border: 10px solid red;
+            box-sizing: content-box;
+            padding: 5px;
+            margin: 20px;
+        }
+        .bd {
+            background-color: rgb(156, 94, 2);
+            width: 100px;
+            height: 50px;
+            border: 10px solid red;
+            box-sizing: border-box;
+            padding: 5px;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="nd">Normal Div</div>
+    <div class="cd">Content Div</div>
+    <div class="bd">Border Div</div>
+</body>
+</html>

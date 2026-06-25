@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transformation Property</title>
+    <style>
+        div {
+            width: 200px;
+            height: 100px;
+            background-color: blueviolet;
+            /* transform: translate(0, 20px); */
+            margin: 120px;
+            padding: 20px;
+            align-content: center;
+            /* transform: translate(50%, 50%); */
+            /* transform: scale(1.5); */
+        }
+        div:hover{
+            transform-origin: bottom right;
+            transform: rotate(80deg);
+            
+        }
+        #sekw {
+            transform: skew(10deg, 30deg);
+        }
+    </style>
+</head>
+<body>
+    <div>Hello</div>
+    <div id="skew">World</div>
+</body>
+</html>
